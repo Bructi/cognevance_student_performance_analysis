@@ -80,7 +80,27 @@ uv run pytest -v
 - **Cleaned Dataset:** 500 unique student records with 0 missing values and validated score/attendance bounds (`[0, 100]`).
 - **Overall Performance:** Mean score **76.79**, pass rate **99.2%**, mean attendance **81.05%**.
 - **Key Finding:** Strong positive correlation between attendance and academic score ($r = 0.5417$, $R^2 = 0.2934$, $p = 1.81 \times 10^{-39}$). Students with 90–100% attendance average **83.90** (100% pass rate) vs. **62.81** (82.35% pass rate) for students below 60% attendance.
-- **Deliverables:** Python scripts, `.ipynb` notebook, raw & cleaned CSV/Excel datasets, 7 visualization charts, and full project report.
+- **Deliverables:** Python scripts, `.ipynb` notebook, raw & cleaned CSV/Excel datasets, 8 visualization charts, Excel & HTML dashboards, and full project report.
+
+---
+
+## Visualizations Preview
+
+### Attendance vs. Academic Score
+![Attendance vs Academic Score](outputs/charts/05_attendance_vs_score_scatter.png)
+
+### Department & Subject Performance
+![Average Score by Department](outputs/charts/01_department_avg_scores.png)
+![Subject-Wise Average Scores](outputs/charts/02_subject_avg_scores.png)
+
+### Score & Attendance Distributions
+![Score and Attendance Histograms](outputs/charts/03_score_and_attendance_histograms.png)
+![Grade and Attendance Pie Charts](outputs/charts/04_grade_and_attendance_pie_charts.png)
+
+### Trends, Correlations & Support Impact
+![Attendance Band and Semester Trends](outputs/charts/06_attendance_band_and_semester_trends.png)
+![Correlation Heatmap](outputs/charts/07_correlation_heatmap.png)
+![Parental Support and Extracurricular Impact](outputs/charts/08_support_and_extracurricular_impact.png)
 
 ---
 
