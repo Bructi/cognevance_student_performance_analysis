@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Performance Analysis — Aniket Dhoke</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --ink: #1b2638;
+      --muted: #5a687c;
+      --accent: #1f4e78;
+      --border: #dce3ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 2rem 1.5rem;
+    }
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    header .container { padding: 0; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.8rem; }
+    .subtitle { margin: 0; opacity: 0.9; font-size: 0.98rem; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+    }
+    .kpi-label { font-size: 0.85rem; color: var(--muted); }
+    .kpi-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin-top: 0.25rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { margin-top: 0; color: var(--accent); font-size: 1.25rem; }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin-top: 0.75rem;
+    }
+    .data-table th, .data-table td {
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.75rem;
+      text-align: left;
+    }
+    .data-table th { background: #eef3f9; color: var(--ink); }
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+      gap: 1.25rem;
+    }
+    .chart-card {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem;
+      background: #fff;
+    }
+    .chart-card img { width: 100%; height: auto; display: block; border-radius: 4px; }
+    .chart-card figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 600;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1rem 0 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Level 1: Student Performance Analysis</h1>
+      <p class="subtitle">Cognevance Technologies — Data Science &amp; Data Analytics | Prepared by Aniket Dhoke</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-label">Total Students</div><div class="kpi-value">500</div></div>
+      <div class="kpi"><div class="kpi-label">Mean Average Score</div><div class="kpi-value">76.79</div></div>
+      <div class="kpi"><div class="kpi-label">Mean Attendance</div><div class="kpi-value">81.05%</div></div>
+      <div class="kpi"><div class="kpi-label">Pass Rate</div><div class="kpi-value">99.2%</div></div>
+      <div class="kpi"><div class="kpi-label">Attendance–Score r</div><div class="kpi-value">0.5417</div></div>
+    </div>
+
+    <section>
+      <h2>Department Performance Summary</h2>
+      <table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>department</th>
+      <th>student_count</th>
+      <th>avg_score</th>
+      <th>avg_attendance</th>
+      <th>avg_study_hours</th>
+      <th>pass_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Computer Science</td>
+      <td>143</td>
+      <td>78.15</td>
+      <td>81.87</td>
+      <td>15.41</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>Data Science</td>
+      <td>121</td>
+      <td>77.52</td>
+      <td>81.01</td>
+      <td>15.47</td>
+      <td>99.17</td>
+    </tr>
+    <tr>
+      <td>Mechanical</td>
+      <td>74</td>
+      <td>76.97</td>
+      <td>81.77</td>
+      <td>16.40</td>
+      <td>98.65</td>
+    </tr>
+    <tr>
+      <td>Electronics</td>
+      <td>77</td>
+      <td>75.60</td>
+      <td>79.35</td>
+      <td>16.89</td>
+      <td>98.70</td>
+    </tr>
+    <tr>
+      <td>Business</td>
+      <td>85</td>
+      <td>74.41</td>
+      <td>80.63</td>
+      <td>15.29</td>
+      <td>98.82</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+
+    <section>
+      <h2>Attendance Band Breakdown</h2>
+      <table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>attendance_band</th>
+      <th>student_count</th>
+      <th>avg_score</th>
+      <th>median_score</th>
+      <th>pass_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Excellent (90-100%)</td>
+      <td>125</td>
+      <td>83.90</td>
+      <td>83.65</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>Good (75-89%)</td>
+      <td>221</td>
+      <td>77.16</td>
+      <td>77.72</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>Average (60-74%)</td>
+      <td>137</td>
+      <td>71.45</td>
+      <td>72.50</td>
+      <td>99.27</td>
+    </tr>
+    <tr>
+      <td>At-Risk (&lt;60%)</td>
+      <td>17</td>
+      <td>62.81</td>
+      <td>64.70</td>
+      <td>82.35</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+
+    <section>
+      <h2>Visualizations</h2>
+      <div class="charts-grid">
+        
+        <figure class="chart-card">
+            <img src="../outputs/charts/01_department_avg_scores.png" alt="01 Department Avg Scores">
+            <figcaption>01 Department Avg Scores</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/02_subject_avg_scores.png" alt="02 Subject Avg Scores">
+            <figcaption>02 Subject Avg Scores</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/03_score_and_attendance_histograms.png" alt="03 Score And Attendance Histograms">
+            <figcaption>03 Score And Attendance Histograms</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/04_grade_and_attendance_pie_charts.png" alt="04 Grade And Attendance Pie Charts">
+            <figcaption>04 Grade And Attendance Pie Charts</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/05_attendance_vs_score_scatter.png" alt="05 Attendance Vs Score Scatter">
+            <figcaption>05 Attendance Vs Score Scatter</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/06_attendance_band_and_semester_trends.png" alt="06 Attendance Band And Semester Trends">
+            <figcaption>06 Attendance Band And Semester Trends</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/07_correlation_heatmap.png" alt="07 Correlation Heatmap">
+            <figcaption>07 Correlation Heatmap</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+            <img src="../outputs/charts/08_support_and_extracurricular_impact.png" alt="08 Support And Extracurricular Impact">
+            <figcaption>08 Support And Extracurricular Impact</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Learnings &amp; Gratitude</h2>
+      <p>
+        Working on this project highlighted how critical thorough data cleaning (deduplication, label standardization,
+        and bounds validation) is before running statistical tests or building charts. Combining correlation analysis
+        with clear visualizations made the impact of attendance, study hours, and support systems immediately actionable.
+      </p>
+      <p>
+        Grateful to <strong>Cognevance Technologies</strong> for designing this practical, industry-oriented task track.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Cognevance Technologies — Level 1 Project &bull; Aniket Dhoke
+  </footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "cleaning": {
+    "raw_rows": 512,
+    "duplicates_removed": 12,
+    "out_of_range_fixed": 6,
+    "missing_values_imputed": 81,
+    "cleaned_rows": 500
+  },
+  "overall": {
+    "total_students": 500,
+    "mean_average_score": 76.79,
+    "median_average_score": 77.39,
+    "std_average_score": 9.78,
+    "min_average_score": 47.0,
+    "max_average_score": 98.8,
+    "mean_attendance_pct": 81.05,
+    "mean_study_hours": 15.78,
+    "pass_rate_pct": 99.2
+  },
+  "subjects": {
+    "math_score": {
+      "mean": 77.54,
+      "median": 77.95,
+      "std": 11.08,
+      "min": 44.0,
+      "max": 100.0
+    },
+    "programming_score": {
+      "mean": 77.41,
+      "median": 77.35,
+      "std": 11.53,
+      "min": 31.8,
+      "max": 100.0
+    },
+    "statistics_score": {
+      "mean": 76.83,
+      "median": 77.35,
+      "std": 11.41,
+      "min": 44.6,
+      "max": 100.0
+    },
+    "communication_score": {
+      "mean": 75.39,
+      "median": 75.85,
+      "std": 10.95,
+      "min": 41.0,
+      "max": 100.0
+    }
+  },
+  "grade_distribution": {
+    "A+": 44,
+    "A": 150,
+    "B": 186,
+    "C": 94,
+    "D": 22,
+    "F": 4
+  },
+  "correlations": {
+    "attendance_vs_score_pearson_r": 0.5417,
+    "attendance_vs_score_pearson_p": 1.8094476732294627e-39,
+    "attendance_vs_score_spearman_r": 0.5333,
+    "attendance_vs_score_spearman_p": 4.3550472663855507e-38,
+    "attendance_regression_slope": 0.4696,
+    "attendance_regression_intercept": 38.7337,
+    "attendance_r_squared": 0.2934,
+    "study_hours_vs_score_pearson_r": 0.379,
+    "study_hours_vs_score_pearson_p": 1.5770335544593912e-18
+  },
+  "charts_generated": [
+    "01_department_avg_scores.png",
+    "02_subject_avg_scores.png",
+    "03_score_and_attendance_histograms.png",
+    "04_grade_and_attendance_pie_charts.png",
+    "05_attendance_vs_score_scatter.png",
+    "06_attendance_band_and_semester_trends.png",
+    "07_correlation_heatmap.png",
+    "08_support_and_extracurricular_impact.png"
+  ]
+}

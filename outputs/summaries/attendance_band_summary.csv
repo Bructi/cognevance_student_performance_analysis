@@ -1,0 +1,5 @@
+attendance_band,student_count,avg_score,median_score,pass_rate
+Excellent (90-100%),125,83.9,83.65,100.0
+Good (75-89%),221,77.16,77.72,100.0
+Average (60-74%),137,71.45,72.5,99.27
+At-Risk (<60%),17,62.81,64.7,82.35
